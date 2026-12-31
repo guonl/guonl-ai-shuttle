@@ -1,0 +1,3 @@
+name,address,user,port,env,dir
+应用节点,app.example.invalid,deploy,22,测试/应用,/srv/app
+日志节点,logs.example.invalid,reader,2222,测试/日志,/var/log

@@ -1,0 +1,29 @@
+appId: com.guonl.shuttle
+productName: Shuttle
+directories:
+  output: release
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+  - "!**/*.node"
+extraResources:
+  - from: build/icon.png
+    to: tray.png
+npmRebuild: false
+mac:
+  identity: '-'
+  category: public.app-category.developer-tools
+  target: dmg
+win:
+  target: nsis
+  signExecutable: false
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  artifactName: Shuttle-${version}-win-${arch}-setup.${ext}
+publish:
+  provider: github
+  owner: guonl
+  repo: guonl-ai-shuttle
